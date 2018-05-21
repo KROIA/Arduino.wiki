@@ -4,7 +4,7 @@
 
 **Arduino libraries**
 
-* [Installation]()
+* [Installation](https://github.com/KROIA/Arduino/wiki/Installation)
 ***
 * [Timer]()
 * [Vector]()
