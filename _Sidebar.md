@@ -6,5 +6,5 @@
 
 * [Installation](https://github.com/KROIA/Arduino/wiki/Installation)
 ***
-* [Timer]()
+* [Timer](https://github.com/KROIA/Arduino/wiki/Timer)
 * [Vector]()
