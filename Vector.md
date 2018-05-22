@@ -74,3 +74,10 @@
 * **Don't** use it in **`myVector.erase(myVector.begin());`**
 ## Syntax
 * `int *p_int = myVector.begin();`
+***
+# T* end();
+## Description
+* Gets the pointer of the last element in the array.
+* **Don't** use it in **`myVector.erase(myVector.end());`**
+## Syntax
+* `int *p_int = myVector.end();`
