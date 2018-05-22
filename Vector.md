@@ -1,7 +1,27 @@
+# Functions
+* Vector();
+* Vector(unsigned int size,TYPE value);
+* ~Vector();
+* void push_back(T element);
+* TYPE& pop_back();
+* TYPE& operator[](unsigned int pos);
+* Vector &operator=(const Vector<TYPE> &vec);
+* Vector &operator+=(const Vector<TYPE> &vec);
+* unsigned int size();
+* void resize(unsigned int size);
+* unsigned int capacity();
+* void erase(unsigned int pos,unsigned int amount = 1);
+* void clear();
+* TYPE* begin();
+* TYPE* end();
+***
+***
+# Vector();
 # Vector(unsigned int size = 0);
 ## Description
 * Constructor
 * **size** predefined a size of the Array
+* No parameter will initialize the arraysize = 0
 ## Syntax
 * `Vector<int> myVector;`
 * `Vector<String> myVector;`
@@ -18,7 +38,7 @@
 * Adds an element to the array.
 ## Syntax
 * `myVector.push_back(15);`
-***
+*** 
 # T& pop_back();
 ## Description
 * Returns the last last element of the array.
@@ -26,6 +46,30 @@
 * Decreses the size of the array.
 ## Syntax
 * `int value = myVector.pop_back();`
+***
+# Vector<TYPE>& operator[unsigned int pos];
+## Description
+* Returns the element of the array at **pos**.
+* If the **pos** is grater than the **size** of the array, it returns the **pos % size**.
+* If the **size** is **5**, and **pos** is **7** than it returns element **2**
+## Syntax
+* `int value = myVector[0]` This gets the first element of the array
+* `int value = myVector[3]` This gets the fourth element of the array
+* `int value = myVector[myVector.size()-1]` This gets the last element of the array
+***
+# Vector &operator=(const Vector<TYPE> &vec);
+## Description
+* Makes the left vector equal the right vector.
+* Both vectors have to be the same type.
+## Syntax
+* `Vector<int> newVector = myVector;`
+***
+# Vector &operator+=(const Vector<TYPE> &vec);
+## Description
+* Copys the right vector to the end of the left vector.
+* Both vectors have to be the same type.
+## Syntax
+* `newVector += myVector;`
 ***
 # unsigned int size();
 ## Description
