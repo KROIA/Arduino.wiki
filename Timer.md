@@ -1,3 +1,15 @@
+# Functions
+* Timer(bool Micros = TMillis);
+* ~Timer();
+* bool update();
+* bool start(unsigned long timeOfDelayIn = 0);
+* unsigned long stop();
+* void onFinished(void (*p_func)());
+* unsigned long runtime();
+* void autoRestart(bool autoRestart);
+* bool isRunning();
+***
+***
 # Timer(bool Micros = TMillis);
 ## Description
 * Constructor of the Timer
