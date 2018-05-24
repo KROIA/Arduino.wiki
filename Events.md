@@ -37,7 +37,7 @@ Mostly such functions will not accept or return any parameters.
 
 So you have to define a function that you can pass to the object.  
 The object stores the address (pointer) of the function.
-The function is triggered when the **. Update (); ** function is called.  
+The function is triggered when the **.Update();** function is called.  
 **But** only if a function has been deposited and the event has occurred.
 ***
 # Make an event
@@ -70,6 +70,6 @@ Structure and task distribution through the functions.
 Clear code.
 
 ## Disadvantages
-Assigned to the **. Update () ** function.
+Assigned to the **.Update()** function.
 **Delays** in the code should be **avoided**.
 Use the [Timer](https://github.com/KROIA/Arduino/wiki/Timer) library instead of the delays.
