@@ -36,7 +36,7 @@ To use an event, you need a function that can be triggered.
 Mostly such functions will not accept or return any parameters.
 
 So you have to define a function that you can pass to the object.  
-The object stores the address (pointer) of the function.
+The object stores the address (pointer) of the function.  
 The function is triggered when the **.Update();** function is called.  
 **But** only if a function has been deposited and the event has occurred.
 ***
