@@ -11,7 +11,7 @@
 * int getPin();
 ***
 ***
-# Button(int pinNr,boolean logicLevel = activeHigh);
+# Button(int pinNr, boolean logicLevel = activeHigh);
 ## Description
 * Constructor
 * Needs a **pinNr** for the button an a **logicLevel**.  
