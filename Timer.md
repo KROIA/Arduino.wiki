@@ -64,6 +64,8 @@ if(myTimer.start(100))
 `myTimer.stop()`   
 ***
 # Events
+You do not know how events work?  
+Look over [here](https://github.com/KROIA/Arduino/wiki/Events)
 ## void onFinished(void (*p_func)());
 ### Description
 * Defines a function, which is called every time when the timer is finished.
