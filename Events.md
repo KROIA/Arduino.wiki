@@ -62,4 +62,14 @@ void myTriggerFunction()
   //Button pressed
 }
 ```
+This is a clear code.
 
+## Advantages
+Simpler programming.
+Structure and task distribution through the functions.
+Clear code.
+
+## Disadvantages
+Assigned to the **. Update () ** function.
+**Delays** in the code should be **avoided**.
+Use the [Timer](https://github.com/KROIA/Arduino/wiki/Timer) library instead of the delays.
