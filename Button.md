@@ -1,1 +1,61 @@
-comming soon
+# Functions
+* Button(int pinNr, boolean logicLevel = activeHigh);
+* ~Button();
+* void update();
+* void OnPressedEdge(void (*p_func)());
+* void OnReleasedEdge(void (*p_func)());
+* void OnBothButtonEdges(void (*p_func)());
+* void IsPressedHigh(void (*p_func)());
+* void IsPressedLow(void (*p_func)());
+* virtual boolean getValue();
+* int getPin();
+***
+***
+# Button(int pinNr, boolean logicLevel = activeHigh);
+## Description
+* Constructor
+* Needs a **pinNr** for the button an a **logicLevel**.  
+  If voltage rises up when the button is pressed, **`logicLevel = avtiveHigh`**  
+  If voltage falls when the button is pressed, **`logicLevel = activeLow`**
+## Syntax  
+  `Button myButton(3);`  
+  `Button myButton(3,activeHigh);`  
+  `Button myButton(3,activeLow);`
+***
+# ~Button();
+## Description
+* Destructor
+## Syntax  
+  `delete &myButton;`
+***
+# void update();
+## Description
+* Reads the state of the button.
+* If any event Function is defined, it will run these in certain conditions.
+## Syntax  
+  `myButton.update();`
+***
+# Events
+You do not know how events work?  
+Look over [here](https://github.com/KROIA/Arduino/wiki/Events)
+## void OnPressedEdge(void (*p_func)());
+* Is executed when a rising edge of the button is detected.
+* **No** values accepted.
+* **NO** return values.
+## void OnReleasedEdge(void (*p_func)());
+* Is executed when a falling edge of the button is detected.
+* **No** values accepted.
+* **NO** return values.
+## void OnBothButtonEdges(void (*p_func)());
+* Is executed when a any edge of the button is detected.
+* **No** values accepted.
+* **NO** return values.
+## void IsPressedHigh(void (*p_func)());
+* Is executed when the button is pressed.
+* **No** values accepted.
+* **NO** return values.
+## void IsPressedLow(void (*p_func)());
+* Is executed when the button isn't pressed.
+* **No** values accepted.
+* **NO** return values.
+***
