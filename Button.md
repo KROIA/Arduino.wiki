@@ -1,6 +1,5 @@
 # Functions
-* Button(int pinNr,  
-boolean logicLevel = activeHigh);
+* Button(int pinNr, boolean logicLevel = activeHigh);
 * ~Button();
 * void update();
 * void OnPressedEdge(void (*p_func)());
