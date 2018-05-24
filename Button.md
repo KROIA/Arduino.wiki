@@ -18,15 +18,15 @@
   If voltage rises up when the button is pressed, **`logicLevel = avtiveHigh`**  
   If voltage falls when the button is pressed, **`logicLevel = activeLow`**
 ## Syntax  
-  `Button myButton(3);`  
-  `Button myButton(3,activeHigh);`  
-  `Button myButton(3,activeLow);`
+`Button myButton(3);`  
+`Button myButton(3,activeHigh);`  
+`Button myButton(3,activeLow);`
 ***
 # ~Button();
 ## Description
 * Destructor
 ## Syntax  
-  `delete &myButton;`
+`delete &myButton;`
 ***
 # void update();
 ## Description
@@ -59,3 +59,14 @@ Look over [here](https://github.com/KROIA/Arduino/wiki/Events)
 * **No** values accepted.
 * **NO** return values.
 ***
+# bool getValue();
+## Description
+* Returns the active state of the button pin.
+## Syntax
+`bool state = myButton.getValue();`
+***
+# int getPin();
+## Description
+* Returns the pin on which the button is connected to.
+## Syntax
+`int buttonPin = myButton.getPin();`
