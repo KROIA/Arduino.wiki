@@ -68,7 +68,7 @@ You do not know how events work?
 Look over [here](https://github.com/KROIA/Arduino/wiki/Events)
 ## void onFinished(void (*p_func)());
 * Is executed when the timer is finished.
-* **No** values accepted.
+* **NO** values accepted.
 * **NO** return values.
 ***
 # unsigned long runtime();
