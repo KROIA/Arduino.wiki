@@ -5,6 +5,7 @@
 **Arduino libraries**
 
 * [Installation](https://github.com/KROIA/Arduino/wiki/Installation)
+* [Event system](https://github.com/KROIA/Arduino/wiki/Events)
 ***
 * [Timer](https://github.com/KROIA/Arduino/wiki/Timer)
 * [Vector](https://github.com/KROIA/Arduino/wiki/Vector)
