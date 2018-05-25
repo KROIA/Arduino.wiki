@@ -2,7 +2,7 @@
 Imagine that you have a button that is supposed to trigger a certain activity.  
 How would you solve this problem?
 
-```
+```c++
 const byte buttonPin = 3;
 
 void myTriggerFunction();
@@ -41,7 +41,7 @@ The function is triggered when the **.Update();** function is called.
 ***
 # Make an event
 An example of an event looks like this:
-```
+```c++
 #include "button.h"
 
 const byte buttonPin = 3;
@@ -68,7 +68,7 @@ Some events allow the defined function to accept parameters.
 e.g. In library B57164 (temperature sensor).  
 There, an event can be triggered when the temperature exceeds or falls below a certain level.  
 When such an event is triggered, the temperature is simultaneously passed to the function.
-```
+```c++
 #include "B57164.h"
 
 const byte sensorPin = A0;
