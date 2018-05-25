@@ -1,5 +1,4 @@
-# Events
-***
+# Default  
 Imagine that you have a button that is supposed to trigger a certain activity.  
 How would you solve this problem?
 
@@ -63,6 +62,34 @@ void myTriggerFunction()
 }
 ```
 This is a clear code.
+
+## Special events
+Some events allow the defined function to accept parameters.  
+e.g. In library B57164 (temperature sensor).  
+There, an event can be triggered when the temperature exceeds or falls below a certain level.  
+When such an event is triggered, the temperature is simultaneously passed to the function.
+```
+#include "B57164.h"
+
+const byte sensorPin = A0;
+const float triggerTemperature = 50;
+Temperature myTempSensor(sensorPin );
+
+void temperatureTooHigh(float temp);
+void setup()
+{
+  myTempSensor.onHigherThan(triggerTemperature ,temperatureTooHigh);
+}
+void loop()
+{
+  myTempSensor.update();
+}
+void temperatureTooHigh(float temp)
+{
+  Serial.print("Temperature too high: ");
+  Serial.println(temp);
+}
+```
 
 ## Advantages
 Simpler programming.
