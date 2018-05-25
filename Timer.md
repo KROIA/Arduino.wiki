@@ -68,8 +68,7 @@ You do not know how events work?
 Look over [here](https://github.com/KROIA/Arduino/wiki/Events)
 ## void onFinished(void (*p_func)());
 ### Description
-* Defines a function, which is called every time when the timer is finished.
-* For this feature you need to run the **update()** function cyclical.
+* This event is called every time when the timer is finished.
 ### Syntax  
 ```
 void myFunction() { //Do something }
