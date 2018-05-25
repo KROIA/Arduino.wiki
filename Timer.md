@@ -17,7 +17,7 @@
 * **TMillis** Defines the timer as an **millis** Timer
 * **TMicros** Defines the timer as an **micros** Timer
 ## Syntax  
-`Timer myTimer;`  
+`Timer myTimer;`
 `Timer myTimer(TMillis);`  
 `Timer myTimer(TMicros);`  
 ***
@@ -49,7 +49,7 @@
 ## Syntax  
 `myTimer.start();`  
 `myTimer.start(100);`  
-```
+```c++
 if(myTimer.start(100)) 
 { 
   //timer finished 
@@ -92,7 +92,7 @@ Look over [here](https://github.com/KROIA/Arduino/wiki/Events)
 * Returns false if the timer is not running.
 ## Syntax  
 `bool state = myTimer.isRunning();`  
-```
+```c++
 if(myTimer.isRunning()) 
 {
   //Do something 
