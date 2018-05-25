@@ -40,11 +40,11 @@ You do not know how events work?
 Look over [here](https://github.com/KROIA/Arduino/wiki/Events)
 ## void OnPressedEdge(void (*p_func)());
 * Is executed when a rising edge of the button is detected.
-* **No** values accepted.
+* **NO** values accepted.
 * **NO** return values.
 ## void OnReleasedEdge(void (*p_func)());
 * Is executed when a falling edge of the button is detected.
-* **No** values accepted.
+* **NO** values accepted.
 * **NO** return values.
 ## void OnBothButtonEdges(void (*p_func)());
 * Is executed when a any edge of the button is detected.
@@ -52,11 +52,11 @@ Look over [here](https://github.com/KROIA/Arduino/wiki/Events)
 * **NO** return values.
 ## void IsPressedHigh(void (*p_func)());
 * Is executed when the button is pressed.
-* **No** values accepted.
+* **NO** values accepted.
 * **NO** return values.
 ## void IsPressedLow(void (*p_func)());
 * Is executed when the button isn't pressed.
-* **No** values accepted.
+* **NO** values accepted.
 * **NO** return values.
 ***
 # bool getValue();
