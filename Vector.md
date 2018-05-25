@@ -90,7 +90,7 @@
 * returns the actual size of the array which is reserved in storage.
 ## example  
 When an element is pushed back the size won't increase until **capacity** <= **size**.  
-```
+```c++
 Vector<int> myVector;
 myVector.resize(5);  
 myVector.size() == 0
