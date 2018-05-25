@@ -48,7 +48,7 @@ Look over [here](https://github.com/KROIA/Arduino/wiki/Events)
 * **NO** return values.
 ## void OnBothButtonEdges(void (*p_func)());
 * Is executed when a any edge of the button is detected.
-* **No** values accepted.
+* **NO** values accepted.
 * **NO** return values.
 ## void IsPressedHigh(void (*p_func)());
 * Is executed when the button is pressed.
