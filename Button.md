@@ -20,7 +20,7 @@
 * Can take **logicLevel**, default (no param) = **activeHigh**.
   If voltage rises up when the button is pressed, **`logicLevel = avtiveHigh`**  
   If voltage falls when the button is pressed, **`logicLevel = activeLow`**
-* You can set the logicLevel as **INPUT_PULLUP** for the Arduino internal pullup resistor.
+* You can set the **logicLevel** as **INPUT_PULLUP** for the Arduino internal pullup resistor.
 ## Syntax  
 `Button myButton(3);`  
 `Button myButton(3,activeHigh);`  
