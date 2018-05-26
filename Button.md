@@ -25,7 +25,7 @@
 `Button myButton(3);`  
 `Button myButton(3,activeHigh);`  
 `Button myButton(3,activeLow);`  
-`Button myButton(3,INPUT_PULLUP );`    
+`Button myButton(3,INPUT_PULLUP);`    
 `Button myButton(3,pullup);`  
 `Button myButton(3,PULLUP);`  
 ***
