@@ -1,5 +1,6 @@
 # Functions
-* Button(int pinNr, boolean logicLevel = activeHigh);
+* Button(int pinNr);
+* Button(int pinNr, unsigned int logicLevel);
 * ~Button();
 * void update();
 * void OnPressedEdge(void (*p_func)());
@@ -11,16 +12,22 @@
 * int getPin();
 ***
 ***
-# Button(int pinNr, boolean logicLevel = activeHigh);
+# Button(int pinNr);
+# Button(int pinNr, unsigned int logicLevel);
 ## Description
 * Constructor
-* Needs a **pinNr** for the button an a **logicLevel**.  
+* Needs a **pinNr** for the button
+* Can take **logicLevel**, default (no param) = **activeHigh**.
   If voltage rises up when the button is pressed, **`logicLevel = avtiveHigh`**  
   If voltage falls when the button is pressed, **`logicLevel = activeLow`**
+* You can set the logicLevel as **INPUT_PULLUP** for the Arduino internal pullup resistor.
 ## Syntax  
 `Button myButton(3);`  
 `Button myButton(3,activeHigh);`  
-`Button myButton(3,activeLow);`
+`Button myButton(3,activeLow);`  
+`Button myButton(3,INPUT_PULLUP );`    
+`Button myButton(3,pullup);`  
+`Button myButton(3,PULLUP);`  
 ***
 # ~Button();
 ## Description
