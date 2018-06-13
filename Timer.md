@@ -12,7 +12,7 @@
 ***
 # Timer(bool Micros = TMillis);
 ## Description
-* Constructor of the Timer
+* Constructor of the timer
 * Parameters are **TMillis** or **TMicros**
 * **TMillis** Defines the timer as an **millis** Timer
 * **TMicros** Defines the timer as an **micros** Timer
