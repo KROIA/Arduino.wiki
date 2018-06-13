@@ -1,5 +1,6 @@
 # Hardware
 ![](https://github.com/KROIA/Arduino/blob/master/libraries/IR_sensor/schematic.png)
+![](https://github.com/KROIA/Arduino/blob/master/libraries/IR_sensor/principle.png)
 # Functions
 * IR_sensor(byte IR_ledPin,byte IR_pdPin);
 * ~IR_sensor();
