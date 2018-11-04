@@ -3,10 +3,10 @@
 * Vector(unsigned int size,TYPE value);
 * ~Vector();
 * void push_back(T element);
-* TYPE& pop_back();
+* TYPE pop_back();
 * TYPE& operator[](unsigned int pos);
-* Vector &operator=(const Vector<TYPE> &vec);
-* Vector &operator+=(const Vector<TYPE> &vec);
+* Vector &operator=(Vector<TYPE> &vec);
+* Vector &operator+=(Vector<TYPE> &vec);
 * unsigned int size();
 * void resize(unsigned int size);
 * unsigned int capacity();
@@ -39,7 +39,7 @@
 ## Syntax  
 `myVector.push_back(15);`
 *** 
-# T& pop_back();
+# T pop_back();
 ## Description
 * Returns the last last element of the array.
 * Deletes the last element in the array.
@@ -57,14 +57,14 @@
 `int value = myVector[3]` This gets the fourth element of the array  
 `int value = myVector[myVector.size()-1]` This gets the last element of the array  
 ***
-# Vector &operator=(const Vector<TYPE> &vec);
+# Vector &operator=(Vector<TYPE> &vec);
 ## Description
 * Makes the left vector equal the right vector.
 * Both vectors have to be the same type.
 ## Syntax  
 `Vector<int> newVector = myVector;`
 ***
-# Vector &operator+=(const Vector<TYPE> &vec);
+# Vector &operator+=(Vector<TYPE> &vec);
 ## Description
 * Copys the right vector to the end of the left vector.
 * Both vectors have to be the same type.
