@@ -1,5 +1,5 @@
 # Hardware
-![](https://github.com/KROIA/Arduino/blob/master/libraries/A3144HallSensor/schematic.png)
+![](https://github.com/KROIA/Arduino/blob/master/libraries/A3144HallSensor/schemati.png)
 ***
 # Functions
 * A3144(byte pin,bool activeHigh = false);
