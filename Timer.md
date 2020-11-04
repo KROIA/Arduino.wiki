@@ -25,7 +25,7 @@
 ## Description
 * Destructor
 ## Syntax  
-`delete &myTimer;`
+`delete p_myTimer;`
 ***
 # bool update();
 ## Description
@@ -61,7 +61,7 @@ if(myTimer.start(100))
 * Stops the timer
 * Returns the current runtime
 ## Syntax   
-`myTimer.stop()`   
+`myTimer.stop();`   
 ***
 # Events
 You do not know how events work?  
